@@ -12,8 +12,8 @@ export const listTodo = os
   .route({ method: "GET", path: "/todos" })
   .input(
     z.object({
-      limit: z.number().int().min(1).max(100).optional(),
-      cursor: z.number().int().min(0).default(0),
+      limit: z.coerce.number().int().min(1).max(100).optional(),
+      cursor: z.coerce.number().int().min(0).default(0),
     }),
   )
   .output(z.array(TodoSchema))
