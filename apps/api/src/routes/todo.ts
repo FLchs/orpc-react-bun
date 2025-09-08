@@ -19,7 +19,7 @@ export const listTodo = os
   .output(z.array(TodoSchema))
   .handler(async ({ input }) => {
     // your list code here
-    return [{ id: 1, name: "name" }];
+    return [{ id: 1, name: "buy eggs", description: "buy eggs for pancakes" }];
   });
 
 export const findTodo = os
